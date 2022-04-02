@@ -7,7 +7,7 @@ Used to define constant value shortcuts to be copied into the code.
 #define <name> [value]
 ```
 
-The command defines a new identifier `<name>`. At the preprocessing phase, the preprocessor will replace every occurrence of this identifier in the code with `[value]` if given, or with nothing if `[value]` is left empty. Anything you put in the `[value]` field will be copy-pasted into the identifier occurrences (apart from code comments).
+The command defines a new identifier `<name>`. At the preprocessing phase, the preprocessor will replace every occurrence of this identifier in the code with `[value]` if given, or with nothing if `[value]` is left empty. Anything you put in the `[value]` field will be copy-pasted into the identifier occurrences (apart from code comments). The naming convention of `<name>` is UPPER_CASE.
 
 This command can be used in conjunction with the **IFDEF** and **IFNDEF** commands to invoke a specific compiler behavior:
 
@@ -71,6 +71,19 @@ The command repeats the contained code for every element in a constant list or g
 The command will generate a repetition of `<code>` for every element of `<constant-list>` or specified range, and replace every occurrence of `<identifier>` in this repetition with the current element.
 
 To see useful constant list definitions go to Screeper global definitions.
+
+**Examples of the REPEAT command**
+```
+#repeat NUM __RANGE(4)
+write `say `, NUM;
+#endrepeat
+
+// Output
+write `say `, 0;
+write `say `, 1;
+write `say `, 2;
+write `say `, 3;
+```
 
 ## MACRO
 
