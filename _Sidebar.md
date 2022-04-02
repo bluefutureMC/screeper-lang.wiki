@@ -4,4 +4,4 @@ The Screeper Wiki
 * [Screeper language documentation](https://github.com/bluefutureMC/screeper-lang/wiki/Screeper-language-documentation)
 * [Screeper header language documentation](https://github.com/bluefutureMC/screeper-lang/wiki/Screeper-header-language-documentation)
 * [Standard library documentation](https://github.com/bluefutureMC/screeper-lang/wiki/Screeper-standard-library-documentation)
-* Screeper architecture
+* [Screeper architecture](https://github.com/bluefutureMC/screeper-lang/wiki/Screeper-architecture)
