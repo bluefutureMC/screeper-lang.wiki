@@ -1,5 +1,5 @@
 The Screeper Wiki
-* [Welcome](https://github.com/bluefutureMC/screeper-lang/wiki/Welcome)
+* [Home](https://github.com/bluefutureMC/screeper-lang/wiki)
 * Getting started with Screeper
 * Screeper language documentation
 * Screeper header language documentation
