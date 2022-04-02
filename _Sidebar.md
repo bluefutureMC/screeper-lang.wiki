@@ -7,5 +7,6 @@ The Screeper Wiki
      * [DEFINE and UNDEF](https://github.com/bluefutureMC/screeper-lang/wiki/Automation-and-code-generation-commands#define-and-undef)
      * [REPEAT](https://github.com/bluefutureMC/screeper-lang/wiki/Automation-and-code-generation-commands#repeat)
      * [MACRO](https://github.com/bluefutureMC/screeper-lang/wiki/Automation-and-code-generation-commands#macro)
+  2. [Conditional commands](https://github.com/bluefutureMC/screeper-lang/wiki/Conditional-commands)
 * [Standard library documentation](https://github.com/bluefutureMC/screeper-lang/wiki/Screeper-standard-library-documentation)
 * [Screeper architecture](https://github.com/bluefutureMC/screeper-lang/wiki/Screeper-architecture)
