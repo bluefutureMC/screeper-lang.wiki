@@ -1,4 +1,4 @@
-# Welcome!
+# Welcome
 
 The Screeper language is a high-level scripting language that compiles into Minecraft: Java Edition in-game coding language Command Block. It allows writing complex programs while abstracting away any game knowledge you need to write Minecraft code.
 
