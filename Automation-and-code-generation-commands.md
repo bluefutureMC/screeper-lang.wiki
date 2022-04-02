@@ -96,5 +96,31 @@ write `say `, ARG;
 
 ## _MACRO_
 
-#macro funcname([param, param [...]])
+Used to define code snippet shortcuts using a template and a set of arguments.
+
+**Syntax**
+```
+#macro <name>([param, param, .. [[,] ...]])
+<code>
 #endmacro
+```
+
+The command defines a new identifier `<name>` that represents a macro that optionally accepts parameters. At the preprocessing phase, the preprocessor will search for occurrences of the identifier with given parameters in the code and will replace them with the macro's `<code>`. The preprocessor will replace all argument occurrences in the copy-pasted `<code>` with the according to the given parameter. The naming convention of `<name>` is UPPER_CASE. To close a macro command, use the `#endmacro` command.
+
+**Example of the MACRO command**
+```
+#macro TELL_VAL(variable)
+write `tellraw @s {"storage":"`, __STORAGE(variable), `","nbt":"`, variable, `"}`;
+#endmacro
+```
+
+It is also possible to define a macro with a variable amount of arguments by writing `...` in the argument list. You can then loop through the arguments using the global __ARGS definition and the REPEAT command:
+```
+#macro SAY_THINGS(...)
+
+#repeat ARG __ARGS // Add a say command for every argument of the macro
+write `say `, ARG;
+#endrepeat
+
+#endmacro
+```
