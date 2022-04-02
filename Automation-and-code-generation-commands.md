@@ -57,7 +57,7 @@ write `say hi 2`;
 #endif
 ```
 
-## REPEAT
+## _REPEAT_
 
 The command repeats the contained code for every element in a constant list or given range.
 
@@ -68,7 +68,7 @@ The command repeats the contained code for every element in a constant list or g
 #endrepeat
 ```
 
-The command will generate a repetition of `<code>` for every element of `<constant-list>` or specified range, and replace every occurrence of `<identifier>` in this repetition with the current element.
+The command will generate a repetition of `<code>` for every element of `<constant-list>` or specified range, and replace every occurrence of `<identifier>` in this repetition with the current element. To close a repeat command, use the `#endrepeat` command.
 
 To see useful constant list definitions go to Screeper global definitions.
 
@@ -84,8 +84,17 @@ write `say `, 1;
 write `say `, 2;
 write `say `, 3;
 ```
+```
+#macro SAY_THINGS(...)
 
-## MACRO
+#repeat ARG __ARGS // Add a say command for every argument of the macro
+write `say `, ARG;
+#endrepeat
+
+#endmacro
+```
+
+## _MACRO_
 
 #macro funcname([param, param [...]])
 #endmacro
