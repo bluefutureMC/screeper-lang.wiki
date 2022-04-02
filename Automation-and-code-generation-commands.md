@@ -57,7 +57,7 @@ write `say hi 2`;
 #endif
 ```
 
-## Repeat
+## REPEAT
 
 The command repeats the contained code for every element in a constant list or given range.
 
@@ -72,7 +72,7 @@ The command will generate a repetition of `<code>` for every element of `<consta
 
 To see useful constant list definitions go to Screeper global definitions.
 
-## Macros
+## MACRO
 
 #macro funcname([param, param [...]])
 #endmacro
