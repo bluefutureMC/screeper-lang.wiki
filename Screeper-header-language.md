@@ -1,5 +1,7 @@
 # Prerequisite
 
+**WIP**
+
 The Screeper header language is a set of commands that are executed by the Screeper compiler's preprocessor before the compilation phase. These commands are useful for automation and for implementation of compile-time logic. The header language's purpose is to extend the Screeper language capabilities outside of the game itself and allow management of datapack files and version control.
 
 # Automation and code generation commands
@@ -65,8 +67,18 @@ write `say hi 2`;
 
 ## Repeat
 
-#repeat ident (__ARGS|__RANGE(start,end,jmp))
+The command repeats the contained code for every element in a constant list or given range.
+
+**Syntax**
+```
+#repeat <identifier> (<constant-list>|__RANGE(start[,end[,jmp]]))
+<code>
 #endrepeat
+```
+
+The command will generate a repetition of `<code>` for every element of `<constant-list>` or specified range, and replace every occurrence of `<identifier>` in this repetition with the current element.
+
+To see useful constant list definitions go to Screeper global definitions.
 
 ## Macros
 
