@@ -1,4 +1,4 @@
-## IF, ELIF and ELSE
+## _IF_, _ELIF_ and _ELSE_
 
 Used to signal parts of the code that should only be compiled under certain conditions. The IF command is used as the initial condition, ELIF states an alternative condition in the case where the initial one doesn't pass, and ELSE is used when no condition is passed.
 
@@ -34,10 +34,10 @@ write `say Made with screeper 0.1!`;
 #endif
 ```
 
-## IFTYPE and IFNTYPE
+## _IFTYPE_ and _IFNTYPE_
 #iftype ident ("REF"|"STR"|"INT"|"FLOAT"|"DOUBLE"|"BOOL") [,(),...]
 #ifntype ident ("REF"|"STR"|"INT"|"FLOAT"|"DOUBLE"|"BOOL") [,(),...]
 
-## IFDEF and IFNDEF
+## _IFDEF_ and _IFNDEF_
 #ifdef ident
 #ifndef ident
