@@ -100,7 +100,7 @@ Used to define code snippet shortcuts using a template and a set of arguments.
 
 **Syntax**
 ```
-#macro <name>([param, param, .. [[,] ...]])
+#macro <name>([param, param, .., [...]])
 <code>
 #endmacro
 ```
