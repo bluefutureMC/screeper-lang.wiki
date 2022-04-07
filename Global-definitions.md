@@ -1,0 +1,7 @@
+* __ARGS
+* __RANGE(start, end, jmp)
+* __TYPE(expression)
+* __MC_VERSION
+* __VERSION
+* __STORAGE(identifier)
+* __NAMESPACE(identifier)
