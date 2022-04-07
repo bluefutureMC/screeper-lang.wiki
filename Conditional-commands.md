@@ -30,7 +30,7 @@ write `say Is this new?`;
 
 // Print the given expression only if it's a string
 #macro PRINT_STRINGS(var)
-#if __TYPEOF(var) == "STR"
+#if __TYPE(var) == "STR"
 write `say STR: `, var;
 #endif
 ```
