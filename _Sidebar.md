@@ -9,7 +9,6 @@ The Screeper Wiki
      * [MACRO](https://github.com/bluefutureMC/screeper-lang/wiki/Automation-and-code-generation-commands#macro)
   2. [Conditional commands](https://github.com/bluefutureMC/screeper-lang/wiki/Conditional-commands)
      * [IF, ELIF and ELSE](https://github.com/bluefutureMC/screeper-lang/wiki/Conditional-commands#if-elif-and-else)
-     * [IFTYPE and IFNTYPE](https://github.com/bluefutureMC/screeper-lang/wiki/Conditional-commands#iftype-and-ifntype)
      * [IFDEF and IFNDEF](https://github.com/bluefutureMC/screeper-lang/wiki/Conditional-commands#ifdef-and-ifndef)
   3. [File management commands](https://github.com/bluefutureMC/screeper-lang/wiki/File-management-commands)
 * [Standard library documentation](https://github.com/bluefutureMC/screeper-lang/wiki/Screeper-standard-library-documentation)
