@@ -28,15 +28,12 @@ write `say WILD!`;
 write `say Is this new?`;
 #endif
 
-// Print message if using a specific screeper version
-#if __VERSION == "0.1"
-write `say Made with screeper 0.1!`;
+// Print the given expression only if it's a string
+#macro PRINT_STRINGS(var)
+#if __TYPEOF(var) == "STR"
+write `say STR: `, var;
 #endif
 ```
-
-## _IFTYPE_ and _IFNTYPE_
-#iftype ident ("REF"|"STR"|"INT"|"FLOAT"|"DOUBLE"|"BOOL") [,(),...]
-#ifntype ident ("REF"|"STR"|"INT"|"FLOAT"|"DOUBLE"|"BOOL") [,(),...]
 
 ## _IFDEF_ and _IFNDEF_
 #ifdef ident
