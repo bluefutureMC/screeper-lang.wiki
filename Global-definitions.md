@@ -5,3 +5,4 @@
 * __VERSION
 * __STORAGE(identifier)
 * __NAMESPACE(identifier)
+* __EVAL(literal-list)
