@@ -7,4 +7,5 @@
 * __NAMESPACE(identifier)
 * __EVAL(literal-list)
 * __MEM_TYPE(identifier)
+* __MEM_LOCATION(identifier)
 * __NAME(identifier)
