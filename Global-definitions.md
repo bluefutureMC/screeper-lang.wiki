@@ -6,3 +6,4 @@
 * __STORAGE(identifier)
 * __NAMESPACE(identifier)
 * __EVAL(literal-list)
+* __MEM_TYPE(identifier)
