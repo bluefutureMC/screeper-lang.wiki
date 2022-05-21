@@ -2,6 +2,7 @@
 * __RANGE(start, end, jmp)
 * __TYPE(expression)
 * __MC_VERSION
+* __MC_VERSION_NUM
 * __VERSION
 * __STORAGE(identifier)
 * __NAMESPACE(identifier)
