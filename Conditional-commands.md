@@ -36,5 +36,29 @@ write `say STR: `, var;
 ```
 
 ## _IFDEF_ and _IFNDEF_
-#ifdef ident
-#ifndef ident
+
+Used to signal parts of the code that should only be compiled if a given identifier is defined. The IFDEF command is used for checking if the identifier is defined, and the IFNDEF command is used for checking if an identifier is **not** defined.
+
+**Syntax**
+```
+#ifdef <identifier>
+<code>
+#endif
+
+#ifndef <identifier>
+<code>
+#endif
+```
+
+At the preprocessing phase, the preprocessor will check if the `<identifier>` is defined (or not defined for ifndef). If the condition passes, `<code>` will be written. If not, nothing will be written. To end the ifdef/ifndef command block use the `#endif` command.
+
+**Examples of the IF, ELIF and ELSE commands**
+```
+#ifdef _DEBUG
+write "# Line 54";
+#endif
+
+#ifndef NO_CATS_ALLOWED
+write "summon minecraft:cat ~ ~ ~";
+#endif
+```
