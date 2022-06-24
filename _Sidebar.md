@@ -11,5 +11,7 @@ The Screeper Wiki
      * [IF, ELIF and ELSE](https://github.com/bluefutureMC/screeper-lang/wiki/Conditional-commands#if-elif-and-else)
      * [IFDEF and IFNDEF](https://github.com/bluefutureMC/screeper-lang/wiki/Conditional-commands#ifdef-and-ifndef)
   3. [File management commands](https://github.com/bluefutureMC/screeper-lang/wiki/File-management-commands)
+     * [INCLUDE](https://github.com/bluefutureMC/screeper-lang/wiki/File-management-commands#include)
+     * [FILE](https://github.com/bluefutureMC/screeper-lang/wiki/File-management-commands#file)
 * [Standard library documentation](https://github.com/bluefutureMC/screeper-lang/wiki/Screeper-standard-library-documentation)
 * [Screeper architecture](https://github.com/bluefutureMC/screeper-lang/wiki/Screeper-architecture)
