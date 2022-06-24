@@ -1,4 +1,9 @@
 #include ("path_to_header"|<path_to_standard_header>)
-#writefile "/path_from_data_pack_root/test.txt"
-#appendfile "/path_from_data_pack_root/test.txt"
+
+#file <write|append> "/path_from_pack_root/test.txt"
+<content>
+#endfile
+
+#file json "/path_from_pack_root/test.json" key1.key2[0] <merge|append|prepend|set|remove>
+<json-content>
 #endfile
