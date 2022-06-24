@@ -34,18 +34,105 @@ Used to create/edit text files at compilation destination folder.
 #endfile
 ```
 
-At the preprocessing phase, the preprocessor will create/edit the file at `<file-path>` and write the given content into it. If the file doesn't already exist, this command will create it.
+At the preprocessing phase, the preprocessor will create/edit the file at `<file-path>` and write the given content into it. If the file doesn't already exist, this command will create it. The `<file-path>` is relative to the compilation destination folder root and is not allowed to move outside of it. To signal the end of the content, use the `#endfile` command.
 
 This command has 3 modes: 
 ### write
 Will override the file at `<file-path>` with `<content>`.
 
+**Examples of the FILE WRITE command**
+```
+#file write "credits.txt"
+This pack was created by ME!
+#endfile
+```
+At compilation, the file at `<compilation-folder>/credits.txt` will contain:
+```
+This pack was created by ME!
+```
+
+Another example:
+```
+#file write "credits.txt"
+This pack was created by ME!
+#endfile
+...
+#file write "credits.txt"
+This pack was created by 0RPH4N!
+#endfile
+```
+At compilation, the file at `<compilation-folder>/credits.txt` will contain:
+```
+This pack was created by 0RPH4N!
+```
+
 ### append
 Will write `<content>` at the end of the file at `<file-path>`. If the file doesn't already exist, it will be created and `<content>` will be written into it.
+
+**Examples of the FILE APPEND command**
+```
+#file write "credits.txt"
+This pack was created by ME!
+#endfile
+```
+At compilation, the file at `<compilation-folder>/credits.txt` will contain:
+```
+This pack was created by ME!
+```
+
+Another example:
+```
+#file write "credits.txt"
+This pack was created by ME!
+#endfile
+...
+#file write "credits.txt"
+
+and 0RPH4N!
+#endfile
+```
+At compilation, the file at `<compilation-folder>/credits.txt` will contain:
+```
+This pack was created by ME!
+and 0RPH4N!
+```
 
 ### json
 Will parse the json content in the file at `<file-path>`, modify the json component at `<json-path>`, and rewrite it into the file. If the file doesn't already exist, this command will create it and the components needed to access `<json-path>`. If the file at `<file-path>` does not contain valid json, it will be overwritten as if it hadn't existed. 
 
 The way this mode targets the portion of the json component to edit is with `<json-path>`. This path is structured as a chain of keys/indices that indicate the place in the component to edit, where `.` symbolizes access to a child component, and `[<index>]` symbolizes the element at `<index>` in a list.
 
-This mode also has 4 modification modes: _set_ - simply sets the value at the `<json-path>` to `<json-content>`, _merge_ - combines the component at `<json-path>` with the component given in `<json-content>`, _append_ - adds `<json-content>` to the end of the list at `<json-path>`, and _prepend_ - adds `<json-content>` to the start of the list at `<json-path>`. If _merge_ is used and `<json-path>` is not a component, or _append_/_prepend_ is used and `<json-path>` is not a list, a compilation error will occour.
+This mode also has 4 modification modes: _set_ - simply sets the value at the `<json-path>` to `<json-content>`, _merge_ - combines the component at `<json-path>` with the component given in `<json-content>`, _append_ - adds `<json-content>` to the end of the list at `<json-path>`, and _prepend_ - adds `<json-content>` to the start of the list at `<json-path>`. If _merge_ is used and `<json-path>` is not a component/empty, or _append_/_prepend_ is used and `<json-path>` is not a list/empty, a compilation error will occour.
+
+**Examples of the FILE JSON command**
+```
+#file json "data/minecraft/tags/functions/load.json" "values" set
+["cool_pack:load"]
+#endfile
+```
+At compilation, the file at `<compilation-folder>/data/minecraft/tags/functions/load.json` will contain:
+```
+{"values":["cool_pack:load"]}
+```
+
+Lets assume this command runs after the last example:
+```
+#file json "data/minecraft/tags/functions/load.json" "values" append
+"cool_pack:load2"
+#endfile
+```
+At compilation, the file will now contain:
+```
+{"values":["cool_pack:load","cool_pack:load2"]}
+```
+
+Lets now assume this command runs:
+```
+#file json "data/minecraft/tags/functions/load.json" "" merge
+{"replace":false}
+#endfile
+```
+At compilation, the file will now contain:
+```
+{"replace":false,"values":["cool_pack:load","cool_pack:load2"]}
+```
